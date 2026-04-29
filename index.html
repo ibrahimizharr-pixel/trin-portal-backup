@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trin Portal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { 
+      background-color: #f8faff; 
+      font-family: sans-serif; 
+    }
+    .card { 
+      transition: transform 0.2s; 
+    }
+    .card:hover { 
+      transform: translateY(-5px); 
+    }
+  </style>
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen p-6">
+  
+  <h1 class="text-6xl font-bold text-blue-600 mb-4">Trin Portal</h1>
+  
+  <p class="text-gray-600 text-xl text-center max-w-2xl mb-12">
+    Your one-stop dashboard for student services and technology tools.<br>
+    Akses semua layanan kampus, proyek, dan sumber belajar dalam satu portal terpadu.
+  </p>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-6xl">
+    
+    <!-- 1. MONITOR -->
+    <a href="http://172.16.66.214:3001" target="_blank" class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+      <div class="mb-4 flex justify-center">
+        <svg class="w-12 h-12 text-blue-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h18v12H3z"></path>
+          <path stroke-linecap="round" stroke-linejoin="round" d="M8 21h8"></path>
+        </svg>
+      </div>
+      <h2 class="text-2xl font-bold text-gray-800 mb-2">Trin Monitor</h2>
+      <p class="text-gray-500 text-sm">Monitor status uptime layanan TRIN POLMAN secara real-time.</p>
+    </a>
+
+    <!-- 2. PANEL -->
+    <a href="http://172.16.66.214:8082" target="_blank" class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+      <div class="mb-4 flex justify-center">
+        <svg class="w-12 h-12 text-green-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </div>
+      <h2 class="text-2xl font-bold text-gray-800 mb-2">Trin Panel</h2>
+      <p class="text-gray-500 text-sm">Panel utama TRIN POLMAN untuk mengatur layanan web dan domain.</p>
+    </a>
+
+    <!-- 3. FILES -->
+    <a href="http://172.16.66.214:8080" target="_blank" class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+      <div class="mb-4 flex justify-center">
+        <svg class="w-12 h-12 text-purple-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 4h16v16H4z"></path>
+          <path stroke-linecap="round" stroke-linejoin="round" d="M8 4v16"></path>
+        </svg>
+      </div>
+      <h2 class="text-2xl font-bold text-gray-800 mb-2">Trin Files</h2>
+      <p class="text-gray-500 text-sm">Akses penyimpanan file digital TRIN POLMAN dengan mudah dan aman.</p>
+    </a>
+
+    <!-- 4. DATABASE (BARU) -->
+    <a href="http://172.16.66.214:MASUKKAN_PORT_DATABASE" target="_blank" class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+      <div class="mb-4 flex justify-center">
+        <svg class="w-12 h-12 text-red-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path>
+        </svg>
+      </div>
+      <h2 class="text-2xl font-bold text-gray-800 mb-2">Trin Database</h2>
+      <p class="text-gray-500 text-sm">Kelola database WordPress dan sistem TRIN secara langsung.</p>
+    </a>
+
+    <!-- 5. SERVER (BARU) -->
+    <a href="http://172.16.66.214:MASUKKAN_PORT_SERVER" target="_blank" class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+      <div class="mb-4 flex justify-center">
+        <svg class="w-12 h-12 text-orange-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+        </svg>
+      </div>
+      <h2 class="text-2xl font-bold text-gray-800 mb-2">Trin Server</h2>
+      <p class="text-gray-500 text-sm">Pantau performa CPU, RAM, dan jaringan server secara real-time.</p>
+    </a>
+
+    <!-- 6. DASHBOARD (BARU) -->
+    <a href="https://172.16.66.214:9443" target="_blank" class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+      <div class="mb-4 flex justify-center">
+        <svg class="w-12 h-12 text-blue-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="7" height="7" rx="1" stroke-linecap="round" stroke-linejoin="round"></rect>
+          <rect x="14" y="3" width="7" height="7" rx="1" stroke-linecap="round" stroke-linejoin="round"></rect>
+          <rect x="14" y="14" width="7" height="7" rx="1" stroke-linecap="round" stroke-linejoin="round"></rect>
+          <rect x="3" y="14" width="7" height="7" rx="1" stroke-linecap="round" stroke-linejoin="round"></rect>
+        </svg>
+      </div>
+      <h2 class="text-2xl font-bold text-gray-800 mb-2">Trin Dashboard</h2>
+      <p class="text-gray-500 text-sm">Dashboard utama untuk mengakses seluruh layanan TRIN dalam satu tampilan.</p>
+    </a>
+
+  </div>
+</body>
+</html>
